@@ -1,0 +1,1015 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ética y Ciudadanía – Módulo 3 | Blog Académico</title>
+<meta name="description" content="Blog académico que integra los cinco subtemas esenciales del Módulo 3: Derechos Humanos, Ciudadanía Global, Convivencia, Empatía y Proyecto de Vida.">
+<meta name="author" content="oliverlarch9-tech">
+<meta property="og:title" content="Ética, Ciudadanía y Desarrollo Humano">
+<meta property="og:description" content="Módulo 3 - Blog Académico con investigación y reflexión personal">
+<meta property="og:type" content="website">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0d0f14;
+    --surface: #14171f;
+    --card: #1a1e28;
+    --border: #2a2f3e;
+    --accent1: #e8a045;
+    --accent2: #5b8dee;
+    --accent3: #e05c7a;
+    --accent4: #4ec9a0;
+    --accent5: #c27bdf;
+    --text: #e8eaf0;
+    --muted: #8892a4;
+    --white: #ffffff;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.75;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 4rem 2rem;
+    position: relative;
+    background:
+      radial-gradient(ellipse 80% 60% at 50% -10%, rgba(91,141,238,.18) 0%, transparent 70%),
+      radial-gradient(ellipse 60% 40% at 90% 80%, rgba(232,160,69,.12) 0%, transparent 70%),
+      var(--bg);
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(rgba(91,141,238,.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(91,141,238,.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: rgba(91,141,238,.15);
+    border: 1px solid rgba(91,141,238,.35);
+    color: var(--accent2);
+    padding: .35rem 1rem;
+    border-radius: 100px;
+    font-size: .8rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    animation: fadeUp .6s ease both;
+  }
+
+  .hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.8rem, 7vw, 6rem);
+    font-weight: 900;
+    line-height: 1.08;
+    letter-spacing: -.02em;
+    margin-bottom: 1.5rem;
+    animation: fadeUp .7s .1s ease both;
+  }
+
+  .hero h1 .highlight {
+    background: linear-gradient(135deg, var(--accent1), var(--accent3));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+
+  .hero-sub {
+    max-width: 600px;
+    color: var(--muted);
+    font-size: 1.1rem;
+    margin-bottom: 3rem;
+    animation: fadeUp .7s .2s ease both;
+  }
+
+  .hero-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .75rem;
+    justify-content: center;
+    animation: fadeUp .7s .3s ease both;
+  }
+
+  .hero-nav a {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--text);
+    text-decoration: none;
+    padding: .55rem 1.2rem;
+    border-radius: 8px;
+    font-size: .85rem;
+    font-weight: 500;
+    transition: all .2s;
+  }
+  .hero-nav a:hover { border-color: var(--accent2); color: var(--accent2); transform: translateY(-2px); }
+
+  /* ── LAYOUT ── */
+  .container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+
+  section { padding: 5rem 0; }
+
+  /* ── SECTION HEADER ── */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 3rem;
+  }
+
+  .section-number {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    line-height: 1;
+    opacity: .12;
+    user-select: none;
+    min-width: 3rem;
+  }
+
+  .section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.2;
+  }
+
+  .section-title .sub {
+    color: var(--muted);
+    font-size: .9rem;
+    margin-top: .25rem;
+  }
+
+  /* ── SUBTEMA CARDS ── */
+  .subtema-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+    margin-bottom: 2.5rem;
+    transition: border-color .25s, transform .25s;
+  }
+  .subtema-card:hover { border-color: rgba(91,141,238,.4); transform: translateY(-3px); }
+
+  .card-header {
+    padding: 1.8rem 2rem 1.4rem;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: flex-start;
+    gap: 1.2rem;
+  }
+
+  .card-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.4rem;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+
+  .card-meta { flex: 1; }
+  .card-tag {
+    display: inline-block;
+    font-size: .72rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    font-weight: 600;
+    padding: .2rem .65rem;
+    border-radius: 100px;
+    margin-bottom: .5rem;
+  }
+
+  .card-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    line-height: 1.3;
+  }
+
+  .card-body { padding: 1.8rem 2rem; }
+  .card-body p { color: var(--muted); margin-bottom: 1rem; font-size: .97rem; }
+  .card-body p:last-child { margin-bottom: 0; }
+
+  /* ── TABS ── */
+  .tabs { display: flex; gap: .5rem; margin-bottom: 1.5rem; flex-wrap: wrap; }
+
+  .tab-btn {
+    background: transparent;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    padding: .4rem 1rem;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: .82rem;
+    cursor: pointer;
+    transition: all .2s;
+  }
+  .tab-btn.active, .tab-btn:hover {
+    background: rgba(91,141,238,.12);
+    border-color: var(--accent2);
+    color: var(--accent2);
+  }
+
+  .tab-content { display: none; }
+  .tab-content.active { display: block; animation: fadeIn .3s ease; }
+
+  /* ── RECURSOS GRID ── */
+  .recursos-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; }
+
+  .recurso-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 1rem 1.2rem;
+    display: flex;
+    gap: .75rem;
+    align-items: flex-start;
+    transition: border-color .2s;
+  }
+  .recurso-item:hover { border-color: var(--accent4); }
+
+  .recurso-icon { font-size: 1.2rem; margin-top: .1rem; flex-shrink: 0; }
+  .recurso-label { font-size: .72rem; text-transform: uppercase; letter-spacing: .08em; color: var(--accent4); font-weight: 600; margin-bottom: .2rem; }
+  .recurso-text { font-size: .88rem; color: var(--muted); }
+  .recurso-link { font-size: .78rem; color: var(--accent2); word-break: break-all; }
+
+  /* ── EJEMPLO BOX ── */
+  .ejemplo-box {
+    background: linear-gradient(135deg, rgba(78,201,160,.08), rgba(91,141,238,.08));
+    border: 1px solid rgba(78,201,160,.25);
+    border-left: 3px solid var(--accent4);
+    border-radius: 0 12px 12px 0;
+    padding: 1.2rem 1.5rem;
+  }
+  .ejemplo-box .label { font-size: .75rem; text-transform: uppercase; letter-spacing: .1em; color: var(--accent4); font-weight: 600; margin-bottom: .5rem; }
+
+  /* ── FUENTES ── */
+  .fuente-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: .9rem 1.2rem;
+    margin-bottom: .6rem;
+    font-size: .87rem;
+    color: var(--muted);
+    position: relative;
+    padding-left: 2.4rem;
+  }
+  .fuente-item::before {
+    content: attr(data-n);
+    position: absolute;
+    left: .9rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-size: .7rem;
+    font-weight: 700;
+    color: var(--accent2);
+    background: rgba(91,141,238,.12);
+    border-radius: 4px;
+    padding: .1rem .35rem;
+  }
+
+  /* ── TIMELINE (Justificación) ── */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0; top: 0; bottom: 0;
+    width: 2px;
+    background: linear-gradient(to bottom, var(--accent1), var(--accent3), var(--accent2), var(--accent4), var(--accent5));
+    border-radius: 2px;
+  }
+  .tl-item { position: relative; margin-bottom: 2rem; }
+  .tl-dot {
+    position: absolute;
+    left: -2.45rem;
+    top: .35rem;
+    width: 14px; height: 14px;
+    border-radius: 50%;
+    border: 2px solid var(--bg);
+    flex-shrink: 0;
+  }
+  .tl-item h4 { font-weight: 600; font-size: 1rem; margin-bottom: .4rem; }
+  .tl-item p { color: var(--muted); font-size: .93rem; }
+
+  /* ── CONCLUSIONES ── */
+  .conclusiones-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+
+  .conclusion-card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.6rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .conclusion-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    border-radius: 14px 14px 0 0;
+  }
+  .conclusion-card:nth-child(1)::before { background: var(--accent1); }
+  .conclusion-card:nth-child(2)::before { background: var(--accent2); }
+  .conclusion-card:nth-child(3)::before { background: var(--accent3); }
+  .conclusion-card:nth-child(4)::before { background: var(--accent4); }
+  .conclusion-card:nth-child(5)::before { background: var(--accent5); }
+
+  .conclusion-card .emoji { font-size: 2rem; margin-bottom: 1rem; display: block; }
+  .conclusion-card h4 { font-family: 'Playfair Display', serif; font-size: 1.05rem; margin-bottom: .6rem; }
+  .conclusion-card p { color: var(--muted); font-size: .9rem; }
+
+  /* ── REFLEXIÓN ── */
+  .reflexion-wrap {
+    background: linear-gradient(135deg, rgba(232,160,69,.07), rgba(224,92,122,.07));
+    border: 1px solid rgba(232,160,69,.2);
+    border-radius: 20px;
+    padding: 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .reflexion-wrap::before {
+    content: '"';
+    position: absolute;
+    top: -1rem; left: 1.5rem;
+    font-family: 'Playfair Display', serif;
+    font-size: 12rem;
+    color: rgba(232,160,69,.06);
+    line-height: 1;
+    pointer-events: none;
+  }
+  .reflexion-wrap p { font-size: 1.05rem; line-height: 1.9; color: var(--text); margin-bottom: 1.2rem; }
+  .reflexion-wrap p:last-child { margin-bottom: 0; }
+
+  /* ── AUTHOR CARD ── */
+  .author-bar {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+  }
+  .author-avatar {
+    width: 64px; height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--accent1), var(--accent3));
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem;
+    flex-shrink: 0;
+  }
+  .author-info h4 { font-weight: 600; font-size: 1rem; margin-bottom: .2rem; }
+  .author-info p { color: var(--muted); font-size: .87rem; }
+
+  /* ── DIVIDER ── */
+  .divider {
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--border), transparent);
+    margin: 0;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--surface);
+    border-top: 1px solid var(--border);
+    padding: 2.5rem 0;
+    text-align: center;
+    color: var(--muted);
+    font-size: .85rem;
+  }
+  footer strong { color: var(--accent1); }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  /* ── SCROLL REVEAL ── */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .6s ease, transform .6s ease; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    .card-body { padding: 1.4rem; }
+    .card-header { padding: 1.4rem; }
+    .reflexion-wrap { padding: 2rem 1.5rem; }
+    .author-bar { flex-direction: column; text-align: center; }
+  }
+
+  /* ── NAV BAR ── */
+  nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background: rgba(13,15,20,.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    padding: 1rem 2rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+  .nav-brand {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--accent1);
+    text-decoration: none;
+  }
+  .nav-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+  .nav-links a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: .85rem;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--text); }
+
+  /* color themes per subtema */
+  .c1 { background: rgba(232,160,69,.15); color: var(--accent1); }
+  .c2 { background: rgba(91,141,238,.15); color: var(--accent2); }
+  .c3 { background: rgba(224,92,122,.15); color: var(--accent3); }
+  .c4 { background: rgba(78,201,160,.15); color: var(--accent4); }
+  .c5 { background: rgba(194,123,223,.15); color: var(--accent5); }
+
+  .border1 { border-color: rgba(232,160,69,.3); }
+  .border2 { border-color: rgba(91,141,238,.3); }
+  .border3 { border-color: rgba(224,92,122,.3); }
+  .border4 { border-color: rgba(78,201,160,.3); }
+  .border5 { border-color: rgba(194,123,223,.3); }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-brand" href="#">⚖ Ética & Ciudadanía</a>
+  <div class="nav-links">
+    <a href="#subtemas">Subtemas</a>
+    <a href="#justificacion">Justificación</a>
+    <a href="#conclusiones">Conclusiones</a>
+    <a href="#reflexion">Reflexión</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+  <span class="hero-tag">📚 Módulo 3 — Evidencia 3</span>
+  <h1>Ética, Ciudadanía<br><span class="highlight">y Desarrollo Humano</span></h1>
+  <p class="hero-sub">Blog académico que integra los cinco subtemas esenciales del Módulo 3, con investigación, recursos y reflexión sobre el actuar ético y ciudadano.</p>
+  <div class="hero-nav">
+    <a href="#subtema1">📜 Derechos Humanos</a>
+    <a href="#subtema2">🌐 Ciudadanía Global</a>
+    <a href="#subtema3">🤝 Convivencia</a>
+    <a href="#subtema4">💛 Empatía</a>
+    <a href="#subtema5">🧭 Proyecto de Vida</a>
+  </div>
+</header>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     SUBTEMAS
+══════════════════════════════════════════ -->
+<section id="subtemas">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">01</div>
+      <div class="section-title">
+        <h2>Subtemas Esenciales del Módulo 3</h2>
+        <p class="sub">Investigación, recursos y ejemplos de aplicación</p>
+      </div>
+    </div>
+
+    <!-- ── SUBTEMA 1 ── -->
+    <div class="subtema-card reveal" id="subtema1">
+      <div class="card-header">
+        <div class="card-icon c1">📜</div>
+        <div class="card-meta">
+          <span class="card-tag c1">Subtema 11.1</span>
+          <h3>Declaración Universal de los Derechos Humanos</h3>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab(this,'t1-info')">📖 Información</button>
+          <button class="tab-btn" onclick="switchTab(this,'t1-rec')">🎬 Recursos</button>
+          <button class="tab-btn" onclick="switchTab(this,'t1-fuentes')">📚 Fuentes APA</button>
+          <button class="tab-btn" onclick="switchTab(this,'t1-ej')">💡 Ejemplo</button>
+        </div>
+
+        <div id="t1-info" class="tab-content active">
+          <p>La <strong style="color:var(--accent1)">Declaración Universal de los Derechos Humanos (DUDH)</strong> fue proclamada por la Asamblea General de la ONU el <strong>10 de diciembre de 1948</strong> en París, como respuesta a las atrocidades de la Segunda Guerra Mundial. Fue elaborada por representantes de distintos contextos legales, culturales y regionales del mundo, estableciendo por primera vez derechos humanos fundamentales que deben protegerse universalmente.</p>
+          <p>Está compuesta por <strong>30 artículos</strong> que cubren derechos civiles, políticos, económicos, sociales y culturales. Sus tres principios fundamentales son: <em>universalidad</em> (todos nacemos libres e iguales en dignidad), <em>indivisibilidad</em> (todos los derechos son interdependientes) e <em>inalienabilidad</em> (no pueden ser arrebatados). Ha sido traducida a más de 500 idiomas y es el documento más traducido del mundo.</p>
+          <p>Aunque no es un tratado jurídicamente vinculante, es el punto de partida del derecho internacional de los derechos humanos y ha inspirado tratados como el PIDCP y el PIDESC. El 10 de diciembre se conmemora como el <strong>Día Internacional de los Derechos Humanos</strong>.</p>
+        </div>
+
+        <div id="t1-rec" class="tab-content">
+          <div class="recursos-grid">
+            <div class="recurso-item">
+              <span class="recurso-icon">🎥</span>
+              <div>
+                <div class="recurso-label">Video</div>
+                <div class="recurso-text">La historia de los Derechos Humanos – ONU</div>
+                <div class="recurso-link">youtube.com/watch?v=oh3BbLk5UIQ</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🖼</span>
+              <div>
+                <div class="recurso-label">Infografía</div>
+                <div class="recurso-text">Los 30 artículos de la DUDH en formato visual</div>
+                <div class="recurso-link">un.org/es/about-us/udhr/history-of-the-declaration</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🌐</span>
+              <div>
+                <div class="recurso-label">Portal interactivo</div>
+                <div class="recurso-text">Sitio oficial DUDH con texto completo y recursos educativos</div>
+                <div class="recurso-link">ohchr.org/es/universal-declaration-of-human-rights</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="t1-fuentes" class="tab-content">
+          <div class="fuente-item" data-n="1">Organización de las Naciones Unidas. (s.f.). <em>La Declaración Universal de los Derechos Humanos.</em> https://www.un.org/es/about-us/universal-declaration-of-human-rights</div>
+          <div class="fuente-item" data-n="2">Amnistía Internacional. (2025, abril 9). <em>Declaración Universal de Derechos Humanos.</em> https://www.amnesty.org/es/what-we-do/universal-declaration-of-human-rights/</div>
+          <div class="fuente-item" data-n="3">Amnistía Internacional España. (2025). <em>¿Qué son los derechos humanos?</em> https://www.es.amnesty.org/en-que-estamos/temas/derechos-humanos/declaracion-universal-derechos-humanos/</div>
+        </div>
+
+        <div id="t1-ej" class="tab-content">
+          <div class="ejemplo-box">
+            <div class="label">💡 Ejemplo de aplicación</div>
+            <p style="color:var(--text);font-size:.95rem;">Un estudiante universitario denuncia acoso escolar apoyándose en el <strong>Artículo 1</strong> (igualdad en dignidad) y el <strong>Artículo 26</strong> (derecho a la educación) de la DUDH. Presenta su caso ante las autoridades institucionales exigiendo condiciones dignas de aprendizaje, demostrando que la DUDH es un instrumento práctico y aplicable en la vida cotidiana.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SUBTEMA 2 ── -->
+    <div class="subtema-card reveal" id="subtema2">
+      <div class="card-header border2">
+        <div class="card-icon c2">🌐</div>
+        <div class="card-meta">
+          <span class="card-tag c2">Subtema 12.3</span>
+          <h3>Ciudadanía Global en el Siglo XXI: Impacto de los Avances Tecnológicos</h3>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab(this,'t2-info')">📖 Información</button>
+          <button class="tab-btn" onclick="switchTab(this,'t2-rec')">🎬 Recursos</button>
+          <button class="tab-btn" onclick="switchTab(this,'t2-fuentes')">📚 Fuentes APA</button>
+          <button class="tab-btn" onclick="switchTab(this,'t2-ej')">💡 Ejemplo</button>
+        </div>
+
+        <div id="t2-info" class="tab-content active">
+          <p>La <strong style="color:var(--accent2)">ciudadanía global</strong> implica una reconfiguración de las concepciones tradicionales de ciudadanía, que históricamente se definían a partir del vínculo entre individuos y Estados nacionales. En el siglo XXI, los avances tecnológicos han facilitado una movilización transnacional de personas, ideas y bienes a velocidades sin precedentes.</p>
+          <p>El <strong>internet y las redes sociales</strong> han expandido los espacios de participación ciudadana más allá de las fronteras físicas. El ciberactivismo, el acceso a información global y las plataformas digitales permiten a las personas involucrarse en causas globales desde lo local. Sin embargo, también generan nuevos retos: desinformación, brecha digital y desigualdades de acceso tecnológico.</p>
+          <p>La <strong>Educación para la Ciudadanía Global (ECG)</strong> busca formar individuos capaces de comprender y participar responsablemente en el mundo interconectado, desarrollando pensamiento crítico, solidaridad intercultural y uso ético de la tecnología.</p>
+        </div>
+
+        <div id="t2-rec" class="tab-content">
+          <div class="recursos-grid">
+            <div class="recurso-item">
+              <span class="recurso-icon">🎥</span>
+              <div>
+                <div class="recurso-label">Video</div>
+                <div class="recurso-text">Educación para la Ciudadanía Global – UNESCO</div>
+                <div class="recurso-link">youtube.com/watch?v=rp0r97pq0mc</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🎮</span>
+              <div>
+                <div class="recurso-label">Actividad lúdica</div>
+                <div class="recurso-text">Juego "Ciudadanos del Mundo" de Oxfam</div>
+                <div class="recurso-link">oxfam.org/es/educacion</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🌐</span>
+              <div>
+                <div class="recurso-label">Portal UNESCO</div>
+                <div class="recurso-text">Educación para la Ciudadanía Mundial</div>
+                <div class="recurso-link">unesco.org/es/global-citizenship-education</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="t2-fuentes" class="tab-content">
+          <div class="fuente-item" data-n="1">Aguilar Forero, N. (2023). Prácticas y desafíos de la educación para la ciudadanía global. <em>Revista Virtual Universidad Católica del Norte.</em> https://revistavirtual.ucn.edu.co/index.php/RevistaUCN/article/view/1541</div>
+          <div class="fuente-item" data-n="2">Bermúdez, A. (2015). Educación para una ciudadanía global y aprendizaje intercultural. <em>Estudios Pedagógicos, 41</em>(2). https://www.scielo.cl/scielo.php?pid=S0719-09482015000200004&script=sci_arttext</div>
+          <div class="fuente-item" data-n="3">Sancho, J. M. (2011). El impacto de las nuevas tecnologías en la educación en valores del siglo XXI. <em>Sinéctica.</em> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1665-109X2011000200002</div>
+        </div>
+
+        <div id="t2-ej" class="tab-content">
+          <div class="ejemplo-box">
+            <div class="label">💡 Ejemplo de aplicación</div>
+            <p style="color:var(--text);font-size:.95rem;">Un grupo de jóvenes crea la campaña <strong>#AguaParaTodos</strong> en redes sociales para visibilizar la crisis hídrica en comunidades rurales de México. Usan herramientas digitales para conectarse con organizaciones internacionales, recolectar fondos y generar conciencia a nivel global desde lo local, ejerciendo una ciudadanía activa y responsable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SUBTEMA 3 ── -->
+    <div class="subtema-card reveal" id="subtema3">
+      <div class="card-header border3">
+        <div class="card-icon c3">🤝</div>
+        <div class="card-meta">
+          <span class="card-tag c3">Subtema 13.2</span>
+          <h3>Convivencia y Exclusión</h3>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab(this,'t3-info')">📖 Información</button>
+          <button class="tab-btn" onclick="switchTab(this,'t3-rec')">🎬 Recursos</button>
+          <button class="tab-btn" onclick="switchTab(this,'t3-fuentes')">📚 Fuentes APA</button>
+          <button class="tab-btn" onclick="switchTab(this,'t3-ej')">💡 Ejemplo</button>
+        </div>
+
+        <div id="t3-info" class="tab-content active">
+          <p>La <strong style="color:var(--accent3)">convivencia</strong> es la capacidad de vivir y relacionarse con otros en un marco de respeto, tolerancia y reconocimiento de la diversidad. Su contraparte, la <strong>exclusión social</strong>, es el proceso por el cual individuos o grupos son discriminados o marginados, impidiéndoles participar plenamente en la sociedad.</p>
+          <p>Las causas de la exclusión son multifactoriales: desigualdad económica, discriminación por género, raza, religión u orientación sexual, falta de acceso a educación, vivienda y salud. En América Latina, históricamente ha afectado a comunidades indígenas, mujeres y grupos en pobreza. Su principal causa estructural es la desigualdad social y económica.</p>
+          <p>Las consecuencias son severas: perpetúa la desigualdad, genera ansiedad, depresión y soledad en las personas excluidas, divide a la sociedad y viola los derechos humanos fundamentales. La <strong>inclusión activa</strong> requiere políticas públicas, educación intercultural y una cultura colectiva de respeto a la diversidad.</p>
+        </div>
+
+        <div id="t3-rec" class="tab-content">
+          <div class="recursos-grid">
+            <div class="recurso-item">
+              <span class="recurso-icon">🎥</span>
+              <div>
+                <div class="recurso-label">Video</div>
+                <div class="recurso-text">El poder de la inclusión – TEDx</div>
+                <div class="recurso-link">youtube.com/watch?v=HSF5RrTPxYs</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🎮</span>
+              <div>
+                <div class="recurso-label">Dinámica grupal</div>
+                <div class="recurso-text">"El círculo de la exclusión": identifica grupos vulnerables en el aula</div>
+                <div class="recurso-link">Manuales de educación intercultural SEP</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🖼</span>
+              <div>
+                <div class="recurso-label">Infografía</div>
+                <div class="recurso-text">Tipos de exclusión social y sus consecuencias</div>
+                <div class="recurso-link">municipiods.com/exclusion-social/</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="t3-fuentes" class="tab-content">
+          <div class="fuente-item" data-n="1">UNIR. (2025, marzo 19). <em>Exclusión social: tipos, consecuencias y ejemplos.</em> Universidad Internacional de La Rioja. https://www.unir.net/revista/ciencias-sociales/exclusion-social/</div>
+          <div class="fuente-item" data-n="2">BBVA. (2026). <em>¿Qué es la exclusión social y cómo podemos prevenirla?</em> https://www.bbva.com/es/sostenibilidad/que-es-la-exclusion-social-y-como-prevenirla/</div>
+          <div class="fuente-item" data-n="3">Concepto.de. (2025). <em>Exclusión social: causas, tipos e impacto social.</em> https://definicion.de/exclusion-social/</div>
+        </div>
+
+        <div id="t3-ej" class="tab-content">
+          <div class="ejemplo-box">
+            <div class="label">💡 Ejemplo de aplicación</div>
+            <p style="color:var(--text);font-size:.95rem;">En una empresa, un trabajador indígena es excluido de reuniones de toma de decisiones por prejuicios culturales. Tras implementar un taller de diversidad e inclusión, la empresa establece políticas de participación equitativa, logrando mayor cohesión y mejores resultados. Este caso muestra cómo transformar la exclusión en convivencia productiva dentro del entorno laboral.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SUBTEMA 4 ── -->
+    <div class="subtema-card reveal" id="subtema4">
+      <div class="card-header border4">
+        <div class="card-icon c4">💛</div>
+        <div class="card-meta">
+          <span class="card-tag c4">Subtema 14.1</span>
+          <h3>Empatía y Escucha</h3>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab(this,'t4-info')">📖 Información</button>
+          <button class="tab-btn" onclick="switchTab(this,'t4-rec')">🎬 Recursos</button>
+          <button class="tab-btn" onclick="switchTab(this,'t4-fuentes')">📚 Fuentes APA</button>
+          <button class="tab-btn" onclick="switchTab(this,'t4-ej')">💡 Ejemplo</button>
+        </div>
+
+        <div id="t4-info" class="tab-content active">
+          <p>La <strong style="color:var(--accent4)">empatía</strong> es la capacidad de reconocer, comprender y conectar con los estados emocionales de otras personas, adoptando una actitud constructiva ante su realidad psicológica. Ser empáticos no significa solo estimar lo que sienten los demás, sino buscar puntos de encuentro genuinos entre nuestra realidad y la de esas personas.</p>
+          <p>La <strong>escucha activa</strong> es la habilidad de atender no solo lo que la persona expresa directamente, sino también los sentimientos, ideas y pensamientos que subyacen a su mensaje. Requiere disposición psicológica (presencia plena, observación), validación emocional y retroalimentación sin juicio. La <strong>escucha empática</strong> integra ambas dimensiones, generando una conexión más profunda y auténtica.</p>
+          <p>Estas habilidades son fundamentales para las relaciones interpersonales saludables, la comunicación efectiva y la resolución de conflictos. Cuando una persona se siente escuchada y comprendida, se fortalece el vínculo interpersonal, se construyen entornos de confianza y se favorece el bienestar emocional de todos los involucrados.</p>
+        </div>
+
+        <div id="t4-rec" class="tab-content">
+          <div class="recursos-grid">
+            <div class="recurso-item">
+              <span class="recurso-icon">🎥</span>
+              <div>
+                <div class="recurso-label">Video</div>
+                <div class="recurso-text">El poder de la empatía – Brené Brown (subtitulado)</div>
+                <div class="recurso-link">youtube.com/watch?v=1Evwgu369Jw</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🎮</span>
+              <div>
+                <div class="recurso-label">Actividad lúdica</div>
+                <div class="recurso-text">"La historia del otro": escucha 3 min sin interrumpir y parafrasea</div>
+                <div class="recurso-link">Dinámica de escucha activa en parejas</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🎧</span>
+              <div>
+                <div class="recurso-label">Audio / Podcast</div>
+                <div class="recurso-text">Empatía y comunicación efectiva – Desarrollo Personal</div>
+                <div class="recurso-link">Disponible en Spotify y YouTube</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="t4-fuentes" class="tab-content">
+          <div class="fuente-item" data-n="1">Psicología y Mente. (2026, enero 21). <em>Escucha empática: claves para comprender esta habilidad.</em> https://psicologiaymente.com/social/escucha-empatica</div>
+          <div class="fuente-item" data-n="2">Psicólogos para Valencia. (2020). <em>Habilidades Sociales: Escucha activa.</em> https://www.psicologosparavalencia.es/habilidades-sociales-escucha-activa/</div>
+          <div class="fuente-item" data-n="3">Universidad de Las Palmas de Gran Canaria. (s.f.). <em>Entrenamiento en empatía y escucha activa.</em> https://www2.ulpgc.es/hege/almacen/download/4/4619/Tema_7_Entrenamiento_en_empatia_y_escucha_activa.pdf</div>
+        </div>
+
+        <div id="t4-ej" class="tab-content">
+          <div class="ejemplo-box">
+            <div class="label">💡 Ejemplo de aplicación</div>
+            <p style="color:var(--text);font-size:.95rem;">En una consulta médica, el doctor practica la escucha activa validando las emociones del paciente antes de emitir un diagnóstico. El paciente se siente comprendido, lo que genera confianza y mayor adherencia al tratamiento. Este caso ilustra el impacto directo de la empatía y la escucha en contextos profesionales de alta responsabilidad.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ── SUBTEMA 5 ── -->
+    <div class="subtema-card reveal" id="subtema5">
+      <div class="card-header border5">
+        <div class="card-icon c5">🧭</div>
+        <div class="card-meta">
+          <span class="card-tag c5">Subtema 15.2</span>
+          <h3>Proyecto de Vida y Nuevo Imperativo Categórico</h3>
+        </div>
+      </div>
+      <div class="card-body">
+        <div class="tabs">
+          <button class="tab-btn active" onclick="switchTab(this,'t5-info')">📖 Información</button>
+          <button class="tab-btn" onclick="switchTab(this,'t5-rec')">🎬 Recursos</button>
+          <button class="tab-btn" onclick="switchTab(this,'t5-fuentes')">📚 Fuentes APA</button>
+          <button class="tab-btn" onclick="switchTab(this,'t5-ej')">💡 Ejemplo</button>
+        </div>
+
+        <div id="t5-info" class="tab-content active">
+          <p>El <strong style="color:var(--accent5)">proyecto de vida</strong> es la construcción consciente y reflexiva del camino que una persona desea recorrer, integrando valores, metas, talentos y compromisos éticos. Abarca tres dimensiones: temporal (pasado, presente y futuro), personal (autoconocimiento) y social (responsabilidad con los demás).</p>
+          <p>El <strong>imperativo categórico de Immanuel Kant</strong> establece: <em>"Obra solo según una máxima tal que puedas querer al mismo tiempo que se torne en ley universal"</em> y <em>"Obra de tal modo que uses la humanidad, siempre como un fin y nunca solo como un medio"</em>. Estos principios basan la moralidad en la autonomía racional del ser humano y son universales, necesarios e incondicionales.</p>
+          <p>El <strong>nuevo imperativo categórico</strong> para el siglo XXI, influenciado por Karl Mannheim, propone aprender a ser amables entre nosotros mientras nos reconocemos mutuamente en nuestra interdependencia social. Aplicado al proyecto de vida, invita a construir un plan basado en principios éticos: respeto a la dignidad humana, responsabilidad social y coherencia entre el pensar, el decir y el actuar.</p>
+        </div>
+
+        <div id="t5-rec" class="tab-content">
+          <div class="recursos-grid">
+            <div class="recurso-item">
+              <span class="recurso-icon">🎥</span>
+              <div>
+                <div class="recurso-label">Video</div>
+                <div class="recurso-text">El imperativo categórico de Kant explicado</div>
+                <div class="recurso-link">youtube.com – Canal Filosofía</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">🎮</span>
+              <div>
+                <div class="recurso-label">Actividad lúdica</div>
+                <div class="recurso-text">Taller "Mi proyecto de vida en 5 años": mapa visual de metas personales, profesionales y éticas</div>
+                <div class="recurso-link">Actividad diseñada para el aula</div>
+              </div>
+            </div>
+            <div class="recurso-item">
+              <span class="recurso-icon">📄</span>
+              <div>
+                <div class="recurso-label">Artículo académico</div>
+                <div class="recurso-text">Kant y su legado en la ética contemporánea</div>
+                <div class="recurso-link">dialnet.unirioja.es/servlet/articulo?codigo=9600346</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="t5-fuentes" class="tab-content">
+          <div class="fuente-item" data-n="1">Tirant lo Blanch. (2025, enero 20). <em>Kant: su filosofía y legado en el pensamiento moderno.</em> https://tirant.com/noticias-tirant/noticia-kant-su-filosofia-y-legado-en-el-pensamiento-moderno/</div>
+          <div class="fuente-item" data-n="2">Utopías y Realidades. (2026). <em>El Nuevo Imperativo Categórico.</em> https://utopiasyrealidades.com/el-nuevo-imperativo-categorico/</div>
+          <div class="fuente-item" data-n="3">Wikipedia. (2026). <em>Ética kantiana.</em> https://es.wikipedia.org/wiki/%C3%89tica_kantiana</div>
+        </div>
+
+        <div id="t5-ej" class="tab-content">
+          <div class="ejemplo-box">
+            <div class="label">💡 Ejemplo de aplicación</div>
+            <p style="color:var(--text);font-size:.95rem;">Una estudiante de medicina diseña su proyecto de vida integrando el imperativo categórico: se compromete a nunca tratar a sus futuros pacientes como un medio (por ejemplo, solo como fuente de ingreso), sino siempre como un fin en sí mismos. Este principio guía sus decisiones académicas, laborales y personales, convirtiéndose en el eje rector de su actuar ético.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     JUSTIFICACIÓN
+══════════════════════════════════════════ -->
+<section id="justificacion" style="background: var(--surface);">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">02</div>
+      <div class="section-title">
+        <h2>¿Por qué estos cinco subtemas?</h2>
+        <p class="sub">Justificación argumentada para el aprendizaje significativo del Módulo 3</p>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot" style="background:var(--accent1);"></div>
+        <h4>📜 Declaración Universal de los Derechos Humanos — El fundamento</h4>
+        <p>Constituye el fundamento normativo y filosófico de cualquier análisis ético y ciudadano. Comprender la DUDH permite reconocer los derechos propios y ajenos, y asumir una postura activa en su defensa. Sin este conocimiento, sería imposible ejercer una ciudadanía responsable y fundamentada en el siglo XXI.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot" style="background:var(--accent2);"></div>
+        <h4>🌐 Ciudadanía Global y Tecnología — El contexto</h4>
+        <p>En un mundo hiperconectado, es imperativo comprender cómo la tecnología transforma el ejercicio ciudadano. Este subtema permite analizar las oportunidades y riesgos del mundo digital, fomentando un uso ético, crítico y responsable de las herramientas tecnológicas que ya forman parte de nuestra vida cotidiana.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot" style="background:var(--accent3);"></div>
+        <h4>🤝 Convivencia y Exclusión — El reto social</h4>
+        <p>La exclusión social es uno de los problemas más urgentes de nuestra época. Abordar este tema desarrolla sensibilidad hacia los grupos vulnerables, capacidad crítica para identificar injusticias y compromiso ético para promover ambientes de convivencia incluyente en el entorno inmediato de cada estudiante.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot" style="background:var(--accent4);"></div>
+        <h4>💛 Empatía y Escucha — La competencia transversal</h4>
+        <p>La empatía y la escucha activa son competencias transversales indispensables para cualquier profesional y ciudadano. Su desarrollo fortalece las relaciones interpersonales, la resolución pacífica de conflictos y la cohesión social, convirtiendo al estudiante en un agente de cambio positivo en su comunidad.</p>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot" style="background:var(--accent5);"></div>
+        <h4>🧭 Proyecto de Vida y Nuevo Imperativo Categórico — La síntesis</h4>
+        <p>Este subtema integra y cierra el módulo al vincular la ética filosófica con el proyecto personal del estudiante. El imperativo categórico ofrece una brújula moral para la toma de decisiones, mientras que el proyecto de vida da dirección y propósito al actuar ético, conectando teoría con identidad personal.</p>
+      </div>
+    </div>
+
+    <div style="margin-top:2.5rem;" class="reveal">
+      <div class="reflexion-wrap" style="background:rgba(91,141,238,.06); border-color:rgba(91,141,238,.2);">
+        <p>Estos cinco subtemas forman un <strong>arco temático coherente</strong>: parten del reconocimiento universal de los derechos humanos, avanzan hacia la comprensión del mundo globalizado y tecnológico, abordan los retos de la convivencia y la exclusión, cultivan habilidades interpersonales fundamentales y culminan en la construcción de un proyecto de vida éticamente fundamentado.</p>
+        <p>Esta secuencia favorece el <strong>aprendizaje significativo</strong> porque conecta lo global con lo personal, lo teórico con lo práctico, y el conocimiento con el actuar ciudadano cotidiano.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     CONCLUSIONES
+══════════════════════════════════════════ -->
+<section id="conclusiones">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">03</div>
+      <div class="section-title">
+        <h2>Conclusiones</h2>
+        <p class="sub">Aprendizajes derivados del estudio de los temas del Módulo 3</p>
+      </div>
+    </div>
+
+    <div class="conclusiones-grid">
+      <div class="conclusion-card reveal">
+        <span class="emoji">📜</span>
+        <h4>Los derechos humanos son universales y vivos</h4>
+        <p>La DUDH no es un documento del pasado; es una hoja de ruta vigente. Comprender sus 30 artículos me permite identificar tanto mis derechos como mis responsabilidades hacia los demás, en cualquier contexto social o laboral.</p>
+      </div>
+      <div class="conclusion-card reveal">
+        <span class="emoji">🌐</span>
+        <h4>La tecnología amplía y transforma la ciudadanía</h4>
+        <p>El mundo digital no es un espacio ajeno a la ética; es un escenario donde nuestras acciones tienen consecuencias reales. Ser un ciudadano global responsable implica el uso crítico y consciente de las herramientas tecnológicas.</p>
+      </div>
+      <div class="conclusion-card reveal">
+        <span class="emoji">🤝</span>
+        <h4>La inclusión es una responsabilidad activa</h4>
+        <p>La exclusión social no desaparece con la indiferencia; se combate con acciones concretas. Aprender sobre sus causas y consecuencias me compromete a ser un agente de convivencia incluyente en mi comunidad y entorno laboral.</p>
+      </div>
+      <div class="conclusion-card reveal">
+        <span class="emoji">💛</span>
+        <h4>Escuchar es un acto de respeto y transformación</h4>
+        <p>Desarrollar la empatía y la escucha activa transforma la calidad de mis relaciones personales y profesionales. Sentirse escuchado es una necesidad humana fundamental; practicar esto es una forma concreta de respetar la dignidad del otro.</p>
+      </div>
+      <div class="conclusion-card reveal">
+        <span class="emoji">🧭</span>
+        <h4>La ética guía el proyecto de vida</h4>
+        <p>El imperativo categórico de Kant me ofrece una brújula clara: actuar de manera que mis acciones puedan convertirse en ley universal y tratar a cada persona siempre como un fin, nunca solo como un medio. Este principio es el eje de mi proyecto de vida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- ══════════════════════════════════════════
+     REFLEXIÓN
+══════════════════════════════════════════ -->
+<section id="reflexion" style="background: var(--surface);">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-number">04</div>
+      <div class="section-title">
+        <h2>Reflexión Personal</h2>
+        <p class="sub">Impacto de la asignatura en mi actuar ético y ciudadano</p>
+      </div>
+    </div>
+
+    <div class="reflexion-wrap reveal">
+      <p>Cursar esta asignatura ha sido un proceso de transformación genuina. Antes de comenzar el Módulo 3, mi comprensión de conceptos como ciudadanía, exclusión o empatía era superficial, casi abstracta. Hoy comprendo que estos temas no son teorías alejadas de la realidad cotidiana, sino marcos de acción que moldean cada decisión que tomo como persona y como profesional.</p>
+      <p>La Declaración Universal de los Derechos Humanos me ha enseñado que la dignidad no es un privilegio sino un derecho inherente a cada ser humano, lo cual me obliga a cuestionar mis propias actitudes y comportamientos. El estudio de la ciudadanía global y el impacto de la tecnología me ha hecho más consciente de mi responsabilidad en los espacios digitales que habito a diario.</p>
+      <p>Entender la convivencia y la exclusión me ha dado herramientas para identificar injusticias que antes normalizaba, y el compromiso ético de actuar ante ellas en mi entorno inmediato: en la universidad, en el trabajo, en la familia. La empatía y la escucha activa, lejos de ser habilidades "blandas", son ahora prácticas que busco cultivar conscientemente en cada interacción.</p>
+      <p>Finalmente, vincular el proyecto de vida con el nuevo imperativo categórico me ha dado claridad sobre la coherencia que debo mantener entre mis valores y mis acciones. <strong>No basta con saber qué es correcto; lo ético es actuar en consecuencia, incluso cuando es difícil.</strong> Esta asignatura no solo ha enriquecido mi formación académica; ha impactado profundamente en la persona que deseo ser y en el profesional que aspiro a convertirme.</p>
+    </div>
+
+  </div>
+</section>
+
+<div class="divider"></div>
+
+<!-- AUTHOR -->
+<section style="padding: 3rem 0;">
+  <div class="container">
+    <div class="author-bar reveal">
+      <div class="author-avatar">👤</div>
+      <div class="author-info">
+        <h4>Blog Académico — Evidencia 3, Parte 2</h4>
+        <p>Módulo 3: Ética, Ciudadanía y Desarrollo Humano · Mayo 2026</p>
+        <p style="margin-top:.3rem; font-size:.8rem; color:var(--muted);">Este blog ha sido elaborado con fines académicos e integra investigación de fuentes primarias, recursos multimedia y reflexión personal sobre los subtemas esenciales del módulo.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <p>Blog Académico · Módulo 3 · <strong>Ética, Ciudadanía y Desarrollo Humano</strong> · 2026</p>
+  <p style="margin-top:.4rem; font-size:.78rem; color:#5a6478;">Elaborado con propósito académico. Fuentes citadas en formato APA.</p>
+</footer>
+
+<script>
+  // TAB SWITCHING
+  function switchTab(btn, contentId) {
+    const card = btn.closest('.card-body');
+    card.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    card.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+    btn.classList.add('active');
+    document.getElementById(contentId).classList.add('active');
+  }
+
+  // SCROLL REVEAL
+  const revealEls = document.querySelectorAll('.reveal');
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
+  revealEls.forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
